@@ -1,0 +1,39 @@
+{
+  "cancellations" : [ {
+    "movie" : "Batman",
+    "showtimeId" : 1002,
+    "hall" : "Hall 1",
+    "member" : "Shinnie",
+    "cancelReason" : "Change of plan."
+  }, {
+    "movie" : "Avengers",
+    "showtimeId" : 4001,
+    "hall" : "Hall 4",
+    "member" : "Weixin",
+    "cancelReason" : "Personal reasons."
+  }, {
+    "movie" : "Batman",
+    "showtimeId" : 1002,
+    "hall" : "Hall 2",
+    "member" : "Erica",
+    "cancelReason" : "Double booking by mistake."
+  }, {
+    "movie" : "Minions",
+    "member" : "Jinghong",
+    "hall" : "Hall 6",
+    "showtimeId" : 6001,
+    "cancelReason" : "Unable to attend due to an emergency."
+  }, {
+    "movie" : "Batman",
+    "member" : "Jinghong",
+    "hall" : "Hall 1",
+    "showtimeId" : "1001",
+    "cancelReason" : "Change of plan."
+  }, {
+    "movie" : "Batman",
+    "member" : "Weixin",
+    "hall" : "Hall 1",
+    "showtimeId" : "1001",
+    "cancelReason" : "Change of mind."
+  } ]
+}

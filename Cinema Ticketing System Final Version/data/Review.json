@@ -1,0 +1,103 @@
+{
+  "reviews" : [ {
+    "movie" : "Batman",
+    "member" : "Shinnie",
+    "rating" : 4.8,
+    "comment" : "Mind-blowing! A masterpiece with cool visuals and a complex storyline."
+  }, {
+    "movie" : "Erica",
+    "member" : "Weixin",
+    "rating" : 5,
+    "comment" : "Stunning effects and a great storyline. A must-watch!"
+  }, {
+    "movie" : "Batman",
+    "member" : "Erica",
+    "rating" : 4.5,
+    "comment" : "A very cool movie! Recommended to every action movie lover."
+  }, {
+    "movie" : "Jurassic Park",
+    "member" : "Shinnie",
+    "rating" : 4.7,
+    "comment" : "A thrilling adventure with amazing dinosaur effects. A timeless classic!"
+  }, {
+    "movie" : "Batman",
+    "member" : "Weixin",
+    "rating" : 4.9,
+    "comment" : "Dark, intense, and beautifully crafted. One of the best superhero movies!"
+  }, {
+    "movie" : "Minions",
+    "member" : "JingHong",
+    "rating" : 4.6,
+    "comment" : "Hilarious and adorable! A fun watch for all ages."
+  }, {
+    "movie" : "Barbie",
+    "member" : "Erica",
+    "rating" : 4.8,
+    "comment" : "A visually stunning and empowering movie with a great message."
+  }, {
+    "movie" : "Jaws",
+    "member" : "Shinnie",
+    "rating" : 4.5,
+    "comment" : "Suspenseful and iconic! The soundtrack alone gives chills."
+  }, {
+    "movie" : "Avengers",
+    "member" : "Weixin",
+    "rating" : 5.0,
+    "comment" : "An epic conclusion with unforgettable action scenes!"
+  }, {
+    "movie" : "Starwars",
+    "member" : "JingHong",
+    "rating" : 4.9,
+    "comment" : "A legendary space saga with fantastic world-building and characters!"
+  }, {
+    "movie" : "Jurassic Park",
+    "member" : "Erica",
+    "rating" : 4.6,
+    "comment" : "A jaw-dropping adventure! Dinosaurs have never looked so real."
+  }, {
+    "movie" : "Minions",
+    "member" : "Weixin",
+    "rating" : 4.5,
+    "comment" : "Laugh-out-loud funny! A movie that never fails to entertain."
+  }, {
+    "movie" : "Barbie",
+    "member" : "JingHong",
+    "rating" : 4.9,
+    "comment" : "A colorful and heartwarming story filled with nostalgia and charm."
+  }, {
+    "movie" : "Jaws",
+    "member" : "Erica",
+    "rating" : 4.7,
+    "comment" : "Terrifying yet brilliant. The ultimate shark movie!"
+  }, {
+    "movie" : "Avengers",
+    "member" : "Shinnie",
+    "rating" : 5.0,
+    "comment" : "An action-packed blockbuster that brings all the heroes together perfectly!"
+  }, {
+    "movie" : "Starwars",
+    "member" : "Weixin",
+    "rating" : 4.8,
+    "comment" : "A legendary franchise that shaped sci-fi cinema forever."
+  }, {
+    "movie" : "Batman",
+    "member" : "Jinghong",
+    "rating" : 1.0,
+    "comment" : "bad"
+  }, {
+    "movie" : "Jurassic Park",
+    "member" : "Jinghong",
+    "rating" : 6.0,
+    "comment" : "It's so so"
+  }, {
+    "movie" : "Barbie",
+    "member" : "Jinghong",
+    "rating" : 5.0,
+    "comment" : "mid"
+  }, {
+    "movie" : "Batman",
+    "member" : "Shinnie",
+    "rating" : 3.0,
+    "comment" : "sguded,lcklc"
+  } ]
+}
